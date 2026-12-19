@@ -20,7 +20,7 @@ A fictional bank's database of customers, accounts and a year of card transactio
 
 ## Tools
 - PostgreSQL 
-- Power BI Desktop 
+- Power BI 
 
 ## How it was made
 The dataset is fictional. It was generated and does not describe any real bank or customer. 
